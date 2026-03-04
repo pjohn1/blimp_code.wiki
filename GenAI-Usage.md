@@ -2,6 +2,8 @@
 
 The goal of this project was to learn how to assemble and program a nonlinear system. As a result, GenAI was not used for generating code that enabled this process. The primary uses for GenAI were to program a teleoperation controller (which uses my baseline controllers, GenAI just programmed the data sending from keyboard/joystick to high level controller pipeline) and testing GUI.
 
+Other uses for GenAI were to learn how to write bytestrings over Serial, send UDP packets, create a bridge between WSL2 and OptiTrack, and other search-based queries.
+
 ## Teleoperation Controller
 
 Prompt: 
