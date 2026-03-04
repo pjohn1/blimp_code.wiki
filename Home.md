@@ -13,3 +13,7 @@ Blimps allow the same 3D maneuverability (albeit, slower) while removing the ris
 ## The Wiki
 
 This wiki will give an overview of how to setup the MABs, teleoperate them, and begin implementing your own algorithms through low-level code or using the blimp API (not implemented yet).
+
+## Structure
+
+The wiki will give an overview of how to setup and run the blimps. If you browse through the filesystem, each package has a readme of the associated code that gives a high-level overview while each individual file has comments describing low-level implementation.
