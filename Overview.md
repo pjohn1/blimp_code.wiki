@@ -16,4 +16,4 @@ This wiki will give an overview of how to setup the MABs, teleoperate them, and 
 
 ## Structure
 
-The wiki will give an overview of how to setup and run the blimps. If you browse through the filesystem, each package has a readme of the associated code that gives a high-level overview while each individual file has comments describing low-level implementation.
+The sidebar pages will give an overview of setting up and running the blimps. If you browse through the filesystem, each package has a readme of the associated code that gives a high-level overview while each individual file has comments describing low-level implementation.
