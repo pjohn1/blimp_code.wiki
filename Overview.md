@@ -25,10 +25,13 @@ There are five packages that are either useful or reference code:
 **USEFUL CODE**
 
 blimp_linux - package to use if you are on a machine that is natively running ROS2 (i.e. not using a virtual machine/WSL)
+
 blimp_clean - package to use if you have ROS2 installed on WSL
+
 blimp_msgs - essential package that defines all custom messages in the blimp ROS2 network
 
 **REFERENCE CODE**
 
 blimp_ros - old reference code based on a WSL machine, has some control barrier functions code
+
 blimp_sim - basic RVIZ sim but doesn't use the blimp dynamics, more of a visualization program I used to visualize CBF geometry before testing
