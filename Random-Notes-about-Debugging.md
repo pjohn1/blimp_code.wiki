@@ -15,7 +15,7 @@
 2. Unplug and replug the blimp batteries
 3. Unplug and replug the ground stations
 4. Go through the GUI using the "Verify Setup" button to ensure that there is at least one ground station that communicate with each blimp
-5. **Worst case: **update the blimp and ground station boards to give each blimp a unique name and each ground station a unique blimp name to look for
+5. **Worst case:** update the blimp and ground station boards to give each blimp a unique name and each ground station a unique blimp name to look for
 
 ### Blimps receiving data slowly
 
