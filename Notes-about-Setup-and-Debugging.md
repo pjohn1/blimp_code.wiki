@@ -39,6 +39,17 @@ Forward flight is difficult in this over-damped, under-actuated system. The best
 
 Also, any air conditioning draft will trap the blimps. In Upson 522, there is airflow from the middle of the OptiTrack area to the wall with the door that leads to the roof. Blimps will get stuck in the area between the unit and the wall.
 
+## Setup
+
+### Inflating Balloons
+
+Inflate the helium balloon using the tank in Upson 566. The nozzle of the tank will slide under the inner plastic layer on the balloon inlet, and you should fill it until the balloon (with the battery on it) is around neutral buoyancy. Filling to above neutral buoyancy means you will need to go fishing every time you let go of the balloons, so I would not recommend that (foil balloons are also conductive and will take out a city block if they hit a power line).
+
+### Attaching Markers
+
+Markers can be made using the reflective tape around a silicon ball. They are easily attached using two-sided tape or simply making a loop out of one sided tape. It is better to make unique patterns as to not confuse OptiTrack and easily identify which blimp is which.
+
+
 ## Inconsistencies
 
 - OptiTrack uses a different coordinate frame definition in that Z is not a vertical direction. Additionally, the value returned from OptiTrack is a quaternion instead of euler angles - this is all handled in the provided OptiTrack scripts but is good to understand for debugging purposes.
