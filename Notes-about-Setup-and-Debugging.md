@@ -3,7 +3,7 @@
 ## Parts
 
 - balloons: [link](https://www.amazon.com/PartyWoo-Balloons-Birthday-Decorations-Wedding/dp/B0CJB5K7NW/[…]d=5c4cf8a6cfc43a46ba95d5402cb30338&qid=1762552230&sr=8-3&th=1)
-- brushless DC motors: 
+- brushed DC motors: [link](https://www.amazon.com/Coliao-Coreless-19000KV-Propeller-Quadcopter/dp/B0CHYDJMF2/ref=pd_sbs_d_sccl_1_3/130-3221543-4849754?pd_rd_w=sS4hC&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=EWBHQ33B8M7HCWCGCBG6&pd_rd_wg=ot6zW&pd_rd_r=2ebdcc6e-df37-43b0-aa60-379a20ac72f1&pd_rd_i=B0CHYDJMF2&psc=1)
 - propellors: 
 - voltage limiter (for prototype 0):  
 
