@@ -37,3 +37,7 @@ blimp_ros - old reference code based on a WSL machine, has some control barrier 
 blimp_sim - basic RVIZ sim but doesn't use the blimp dynamics, more of a visualization program I used to visualize CBF geometry before testing
 
 CS5756_Final_Project_(updated).ipynb - Reinforcement learning (PPO) station keeping controller, good reference for a higher fidelity simulation
+
+## Reference
+
+In the Box folder is my full MEng report detailing setup of the blimps and control structure as well as implementations in class projects. This is a great reference for gaining a deeper understanding of how our specific blimps work. Additionally, the Georgia Tech papers in the Box folder are a great reference for blimp dynamics and control.
