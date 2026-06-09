@@ -36,4 +36,4 @@ blimp_ros - old reference code based on a WSL machine, has some control barrier 
 
 blimp_sim - basic RVIZ sim but doesn't use the blimp dynamics, more of a visualization program I used to visualize CBF geometry before testing
 
-CS5756_Final_Project_(updated).ipynb - Reinforcement learning station keeping controller, good reference for a higher fidelity simulation
+CS5756_Final_Project_(updated).ipynb - Reinforcement learning (PPO) station keeping controller, good reference for a higher fidelity simulation
